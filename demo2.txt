@@ -4,3 +4,5 @@ the core libraries are langchain and langgraph
 for database we can use the POSTGRESQL
 sun is sets it was evening time.
 final term exams comming ahead
+
+i love pakistan
